@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Dalbade Click</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="../index.html" style="text-decoration: none;">
+                        <h1><i class="fas fa-mouse-pointer"></i> Dalbade Click</h1>
+                    </a>
+                </div>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../index.html#features" class="nav-link">Features</a>
+                    <a href="../index.html#about" class="nav-link">About</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                </div>
+                
+                <div class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-sun" id="themeIcon"></i>
+                </div>
+                
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Register Section -->
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-header">
+                    <h2>Create Account</h2>
+                    <p>Join Dalbade Click and unlock amazing features</p>
+                </div>
+                
+                <form id="registerForm" class="auth-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">
+                                <i class="fas fa-user"></i> First Name
+                            </label>
+                            <input type="text" id="firstName" name="firstName" required 
+                                   placeholder="Enter your first name">
+                            <div class="error-message" id="firstNameError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">
+                                <i class="fas fa-user"></i> Last Name
+                            </label>
+                            <input type="text" id="lastName" name="lastName" required 
+                                   placeholder="Enter your last name">
+                            <div class="error-message" id="lastNameError"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">
+                            <i class="fas fa-envelope"></i> Email Address
+                        </label>
+                        <input type="email" id="email" name="email" required 
+                               placeholder="Enter your email">
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">
+                            <i class="fas fa-lock"></i> Password
+                        </label>
+                        <input type="password" id="password" name="password" required 
+                               placeholder="Create a password">
+                        <div class="password-strength">
+                            <div class="strength-meter">
+                                <div class="strength-fill" id="strengthFill"></div>
+                            </div>
+                            <div class="strength-text" id="strengthText"></div>
+                        </div>
+                        <div class="error-message" id="passwordError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirmPassword">
+                            <i class="fas fa-lock"></i> Confirm Password
+                        </label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required 
+                               placeholder="Confirm your password">
+                        <div class="error-message" id="confirmPasswordError"></div>
+                    </div>
+                    
+                    <div class="form-group terms-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="terms" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#" class="terms-link">Terms of Service</a> and <a href="#" class="terms-link">Privacy Policy</a>
+                        </label>
+                        <div class="error-message" id="termsError"></div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary auth-btn">
+                        <i class="fas fa-user-plus"></i> Create Account
+                    </button>
+                    
+                    <div class="auth-divider">
+                        <span>Or sign up with</span>
+                    </div>
+                    
+                    <div class="social-auth">
+                        <button type="button" class="social-btn google-btn">
+                            <i class="fab fa-google"></i> Google
+                        </button>
+                        <button type="button" class="social-btn github-btn">
+                            <i class="fab fa-github"></i> GitHub
+                        </button>
+                    </div>
+                    
+                    <div class="auth-footer">
+                        Already have an account? 
+                        <a href="login.html" class="auth-link">Sign in here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional CSS for register page -->
+    <style>
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .password-strength {
+            margin-top: 10px;
+        }
+        
+        .strength-meter {
+            height: 5px;
+            background-color: rgba(255, 222, 5, 0.2);
+            border-radius: 3px;
+            overflow: hidden;
+            margin-bottom: 5px;
+        }
+        
+        .strength-fill {
+            height: 100%;
+            width: 0%;
+            background-color: #ff3860;
+            transition: width 0.3s ease, background-color 0.3s ease;
+        }
+        
+        .strength-text {
+            font-size: 0.8rem;
+            text-align: right;
+        }
+        
+        .terms-group {
+            margin-top: 30px;
+        }
+        
+        .terms-link {
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        /* Light mode terms link */
+        body.light-mode .terms-link {
+            color: #FFDE05;
+        }
+        
+        body.light-mode .terms-link:hover {
+            color: #FFDE05;
+            opacity: 0.8;
+        }
+        
+        /* Dark mode terms link */
+        body.dark-mode .terms-link {
+            color: #000000;
+        }
+        
+        body.dark-mode .terms-link:hover {
+            color: #000000;
+            opacity: 0.8;
+        }
+        
+        /* Responsive form row */
+        @media (max-width: 767px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+        }
+    </style>
+
+    <!-- JavaScript Files -->
+    <script src="../js/main.js"></script>
+    <script src="../js/theme-toggle.js"></script>
+    <script>
+        // Password strength checker
+        const passwordInput = document.getElementById('password');
+        const strengthFill = document.getElementById('strengthFill');
+        const strengthText = document.getElementById('strengthText');
+        
+        passwordInput.addEventListener('input', function() {
+            const password = this.value;
+            let strength = 0;
+            let text = '';
+            let color = '#ff3860';
+            
+            // Check password strength
+            if (password.length >= 8) strength++;
+            if (/[A-Z]/.test(password)) strength++;
+            if (/[a-z]/.test(password)) strength++;
+            if (/[0-9]/.test(password)) strength++;
+            if (/[^A-Za-z0-9]/.test(password)) strength++;
+            
+            // Update strength meter
+            const percentage = (strength / 5) * 100;
+            strengthFill.style.width = percentage + '%';
+            
+            // Update text and color
+            switch(strength) {
+                case 0:
+                case 1:
+                    text = 'Very Weak';
+                    color = '#ff3860';
+                    break;
+                case 2:
+                    text = 'Weak';
+                    color = '#ff7b00';
+                    break;
+                case 3:
+                    text = 'Good';
+                    color = '#ffde05';
+                    break;
+                case 4:
+                    text = 'Strong';
+                    color = '#7bff00';
+                    break;
+                case 5:
+                    text = 'Very Strong';
+                    color = '#00b300';
+                    break;
+            }
+            
+            strengthFill.style.backgroundColor = color;
+            strengthText.textContent = text;
+            strengthText.style.color = color;
+        });
+        
+        // Register form validation
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const firstName = document.getElementById('firstName').value;
+            const lastName = document.getElementById('lastName').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const terms = document.getElementById('terms').checked;
+            
+            // Get error elements
+            const errors = {
+                firstName: document.getElementById('firstNameError'),
+                lastName: document.getElementById('lastNameError'),
+                email: document.getElementById('emailError'),
+                password: document.getElementById('passwordError'),
+                confirmPassword: document.getElementById('confirmPasswordError'),
+                terms: document.getElementById('termsError')
+            };
+            
+            // Reset errors
+            Object.values(errors).forEach(error => {
+                error.style.display = 'none';
+            });
+            
+            let isValid = true;
+            
+            // First name validation
+            if (!firstName.trim()) {
+                errors.firstName.textContent = 'First name is required';
+                errors.firstName.style.display = 'block';
+                isValid = false;
+            } else if (firstName.length < 2) {
+                errors.firstName.textContent = 'First name must be at least 2 characters';
+                errors.firstName.style.display = 'block';
+                isValid = false;
+            }
+            
+            // Last name validation
+            if (!lastName.trim()) {
+                errors.lastName.textContent = 'Last name is required';
+                errors.lastName.style.display = 'block';
+                isValid = false;
+            } else if (lastName.length < 2) {
+                errors.lastName.textContent = 'Last name must be at least 2 characters';
+                errors.lastName.style.display = 'block';
+                isValid = false;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email) {
+                errors.email.textContent = 'Email is required';
+                errors.email.style.display = 'block';
+                isValid = false;
+            } else if (!emailRegex.test(email)) {
+                errors.email.textContent = 'Please enter a valid email address';
+                errors.email.style.display = 'block';
+                isValid = false;
+            }
+            
+            // Password validation
+            if (!password) {
+                errors.password.textContent = 'Password is required';
+                errors.password.style.display = 'block';
+                isValid = false;
+            } else if (password.length < 6) {
+                errors.password.textContent = 'Password must be at least 6 characters';
+                errors.password.style.display = 'block';
+                isValid = false;
+            }
+            
+            // Confirm password validation
+            if (!confirmPassword) {
+                errors.confirmPassword.textContent = 'Please confirm your password';
+                errors.confirmPassword.style.display = 'block';
+                isValid = false;
+            } else if (password !== confirmPassword) {
+                errors.confirmPassword.textContent = 'Passwords do not match';
+                errors.confirmPassword.style.display = 'block';
+                isValid = false;
+            }
+            
+            // Terms validation
+            if (!terms) {
+                errors.terms.textContent = 'You must agree to the terms and conditions';
+                errors.terms.style.display = 'block';
+                isValid = false;
+            }
+            
+            if (isValid) {
+                // Here you would normally send the data to your backend
+                const userData = {
+                    firstName,
+                    lastName,
+                    email,
+                    password
+                };
+                
+                console.log('Registration attempt:', userData);
+                
+                // Show loading state
+                const submitBtn = document.querySelector('.auth-btn');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Creating Account...';
+                submitBtn.disabled = true;
+                
+                // Simulate API call
+                setTimeout(() => {
+                    // Reset button
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    
+                    // For demo purposes, show success message and redirect
+                    alert('Registration successful! Welcome to Dalbade Click.');
+                    window.location.href = 'login.html';
+                }, 1500);
+            }
+        });
+        
+        // Social register buttons
+        document.querySelector('.google-btn').addEventListener('click', function() {
+            alert('Google registration would be implemented here');
+        });
+        
+        document.querySelector('.github-btn').addEventListener('click', function() {
+            alert('GitHub registration would be implemented here');
+        });
+    </script>
+</body>
+</html>
